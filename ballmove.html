@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Animation Project</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  overflow: hidden;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+.socials a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #00c6ff;
+}
+
+/* CONTAINER */
+#container {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 400px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  overflow: hidden;
+}
+
+/* BALL */
+.ball {
+  position: absolute;
+  border-radius: 50%;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background: rgba(255,255,255,0.1);
+}
+
+/* BUTTON */
+button {
+  position: absolute;
+  bottom: 60px;
+  left: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #00c6ff;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+    <header>
+  <div>
+    <h2>🎯 JavaScript Animation Project</h2>
+    <p style="font-size:13px; opacity:0.8;">
+      Interactive Particle Animation with Mouse Effects, Click Explosion & Speed Control
+    </p>
+  </div>
+
+  <div class="socials">
+    <span style="margin-right:15px;">👤 MALLA ALI MOHAMMAD</span>
+    <a href="#">Instagram</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </div>
+</header>
+
+
+<div id="container"></div>
+
+<button onclick="toggleSpeed()">⚡ Speed</button>
+
+<footer>
+  © 2026 MALLA ALI MOHAMMAD | Animation Project
+</footer>
+
+<!-- IMPORTANT: script at bottom -->
+<script src="script.js"></script>
+
+</body>
+</html>
